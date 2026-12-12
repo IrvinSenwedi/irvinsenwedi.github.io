@@ -1,0 +1,186 @@
+.history {
+  display: grid;
+  grid-template-columns: minmax(0, .8fr) minmax(0, 1fr);
+  column-gap: clamp(24px, 7vw, 100px);
+  width: min(calc(100% - 48px), 1000px);
+  margin-inline: auto;
+  overflow: clip;
+}
+
+.history[hidden] { display: none; }
+
+.history-watch {
+  position: sticky;
+  top: 39svh;
+  align-self: start;
+  height: 0;
+  margin-top: 39svh;
+  width: min(100%, 65svh, 560px);
+  justify-self: center;
+  pointer-events: none;
+}
+
+.history-wrist {
+  position: relative;
+  aspect-ratio: 3 / 2;
+  transform: translateY(calc(-50% + var(--watch-exit-offset, 0px)));
+  mask-image: linear-gradient(63deg, transparent 2%, #000 24%);
+}
+
+.history-photo {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.history-dial {
+  position: absolute;
+  left: 44.08%;
+  top: 52.34%;
+  width: 11.07%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  mask-image: radial-gradient(circle closest-side, #000 85%, transparent 99%);
+}
+
+.history-dial img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: rotate(var(--dial-angle, 0deg));
+}
+
+.milestone {
+  display: grid;
+  align-content: center;
+  min-height: 48svh;
+  padding-block: 12px;
+  box-sizing: border-box;
+}
+
+.history-entries > section:first-child > .milestone:first-child { min-height: 78svh; }
+
+.history:not([hidden]) + .pin-spacer .showcase, .history:not([hidden]) + .showcase { align-content: start; padding-top: clamp(24px, 5svh, 56px); }
+
+.milestone h2 { margin-bottom: clamp(16px, 4vh, 38px); }
+
+.milestone h3 {
+  margin: 4px 0;
+  font: 800 clamp(1.35rem, 3.4vw, 2.4rem)/1.1 "Barlow Condensed", "Arial Narrow", sans-serif;
+  overflow-wrap: anywhere;
+}
+
+.milestone p { margin: 0; }
+.milestone .period { color: #e0c9cb; font-size: .875rem; }
+
+@media (prefers-reduced-motion: reduce), (max-height: 500px) {
+  .history-watch {
+    position: relative;
+    top: auto;
+    margin-top: 48px;
+    height: auto;
+  }
+
+  .history-wrist { transform: none; }
+
+  .history-entries > section:first-child > .milestone:first-child, .milestone { min-height: 0; padding-block: 28px; }
+}
+
+
+
+
+.history-watch { opacity: var(--watch-exit-opacity, 1); }
+
+@media (max-width: 620px) {
+  .history {
+    grid-template-columns: minmax(0, 1fr);
+    width: calc(100% - 36px);
+    padding-block: 20px 40px;
+  }
+
+  .history-watch {
+    position: relative;
+    top: auto;
+    height: auto;
+    width: min(100%, 340px);
+    margin: 0;
+    opacity: 1;
+  }
+
+  .history-wrist { transform: none; }
+  .history-entries > section:first-child > .milestone:first-child,
+  .milestone { min-height: 0; padding-block: 22px; }
+  .milestone + .milestone, .history-entries > section + section {
+    border-top: 1px solid #fff5ed26;
+  }
+}
+
+.role-duties {
+  display: grid;
+  gap: .45rem;
+  max-width: 40ch;
+  margin: 1rem 0 0;
+  padding-inline-start: 1.1rem;
+  color: #f2dfd9;
+  font-size: .875rem;
+}
+
+.role-duties li::marker { color: #dec1c5; }
+
+@media (max-width: 560px) {
+  .role-duties { gap: .35rem; }
+}
+
+.organization-logo {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  object-fit: contain;
+  margin-bottom: .7rem;
+}
+
+.organization-logo--vodacom {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.organization-logo--kinetix { width: 9rem; height: 3.2rem; }
+.organization-logo--cut {
+  width: 10rem;
+  height: 3rem;
+  padding: .35rem;
+  border-radius: .25rem;
+  background: #fff;
+}
+
+.qualifications { margin: .7rem 0 0; }
+.qualifications div + div { margin-top: .65rem; }
+.qualifications dt { font-weight: 600; }
+.qualifications dd {
+  margin: .15rem 0 0;
+  color: #e0c9cb;
+  font-size: .875rem;
+}
+
+.history--carousel {
+  min-height: var(--history-height);
+}
+
+.history--carousel .history-entries {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  height: 78svh;
+}
+
+.history--carousel .history-entries > section,
+.history--carousel .milestone {
+  position: absolute;
+  inset: 0;
+}
+
+.history--carousel .milestone {
+  min-height: 0;
+  padding-block: 24px;
+}

@@ -1,0 +1,56 @@
+{
+  "experience": [
+    {
+      "organization": "Vodacom Regional",
+      "period": "July 2025 – July 2026",
+      "role": "Service Analyst Intern",
+      "logo": "vodacom.png",
+      "duties": [
+        "Coordinated incidents and service requests, following up with technical teams and keeping stakeholders informed.",
+        "Produced operational reports to monitor service performance.",
+        "Worked across teams to investigate and resolve service incidents.",
+        "Placed first in Vodacom Regional’s internal Dragon’s Den Innovation Challenge."
+      ],
+      "qualifications": []
+    },
+    {
+      "organization": "Kinetix Engineering Solutions",
+      "period": "May 2024 – May 2025",
+      "role": "Software Developer (Volunteer)",
+      "logo": "kinetix.webp",
+      "duties": [
+        "Built and maintained mobile and web features using Flutter, Dart, C#/.NET, and REST APIs.",
+        "Integrated authentication and database features using PostgreSQL and Supabase.",
+        "Supported testing, debugging, and deployment, and collaborated using Git."
+      ],
+      "qualifications": []
+    }
+  ],
+  "education": [
+    {
+      "organization": "Central University of Technology",
+      "period": "",
+      "role": "",
+      "logo": "cut.png",
+      "duties": [],
+      "qualifications": [
+        [
+          "Advanced Diploma in Information Technology",
+          "Software Development · 2024–2025 · NQF Level 7"
+        ],
+        [
+          "Diploma in Information Technology",
+          "Software Development · 2018–2023 · NQF Level 6"
+        ]
+      ]
+    },
+    {
+      "organization": "Gaopalelwe Secondary School",
+      "period": "2013–2017",
+      "role": "Grade 12 · NQF Level 4",
+      "logo": "",
+      "duties": [],
+      "qualifications": []
+    }
+  ]
+}

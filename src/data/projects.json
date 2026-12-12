@@ -1,0 +1,72 @@
+[
+  {
+    "id": "safe-signal",
+    "name": "Safe Signal",
+    "problem": "At a hackathon, my team and I took on a tricky question. How do you tell someone you need help and where to find you when you can’t make a call?",
+    "solution": "We built a prototype called Safe Signal. Hold the SOS button for three seconds and your trusted contacts get an alert with your live location. They can let you know they’re on their way.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "Supabase",
+      "Firebase",
+      "Mapbox"
+    ]
+  },
+  {
+    "id": "okae",
+    "name": "OKAE",
+    "problem": "You know when you put your hand up for a taxi and you’re trying to figure out if the driver saw you? That’s where I got the idea for OKAE.",
+    "solution": "I wanted to see what raising your hand on a phone would look like. In the prototype, passengers can send a signal and drivers can see who’s waiting within 500 metres.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "Supabase",
+      "PostgreSQL",
+      "Mapbox"
+    ]
+  },
+  {
+    "id": "china-city-catalogue",
+    "name": "China City Catalogue",
+    "problem": "For an academic demo, I picked a problem I could sum up in one question. Do I really have to go all the way to China City to find out if anyone has what I’m looking for?",
+    "solution": "I built a catalogue where you can check stock and reserve an item for collection. Shop owners can update their stock and see which searches came up empty.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "Supabase",
+      "PostgreSQL"
+    ]
+  },
+  {
+    "id": "past-question-paper-app",
+    "name": "Past Question Paper App",
+    "problem": "Say you’re revising Newton’s laws. You’ve got five years of past papers open and you’re still scrolling through them to find the next question. I wanted learners to get straight to practising.",
+    "solution": "I grouped questions by topic and paired each one with its memo. You can try a question, check your answer and flag it for another go later.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "C#",
+      ".NET",
+      "PostgreSQL",
+      "Supabase",
+      "Python"
+    ]
+  },
+  {
+    "id": "eish",
+    "name": "Eish",
+    "problem": "If two students walk into different shops with the same grocery budget, what does each of them come home with? That’s the idea behind Eish.",
+    "solution": "I built Eish so students can share what they bought, where they shopped and what they paid. You can see how far someone else stretched the same budget before you head to the shops.",
+    "stack": [
+      "Flutter",
+      "Dart",
+      "Riverpod",
+      "Supabase",
+      "PostgreSQL"
+    ]
+  }
+]

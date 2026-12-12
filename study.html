@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hand pose study</title>
+  <link rel="stylesheet" href="./src/styles/study.css">
+</head>
+<body>
+  <main>
+    <h1>Hand pose study</h1>
+    <div class="frame" aria-hidden="true">
+      <img src="%BASE_URL%assets/hands/omnitrix/hand-00.webp" alt="" width="760" height="860" fetchpriority="high">
+    </div>
+    <div class="controls">
+      <label for="pose">Hand pose</label>
+      <output for="pose">Closed fist</output>
+      <input id="pose" type="range" min="0" max="5" value="0" disabled aria-valuetext="Closed fist">
+      <p role="status">Loading photos…</p>
+    </div>
+  </main>
+  <script type="module" src="./src/scripts/study.js"></script>
+</body>
+</html>

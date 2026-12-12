@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Irvin | Software developer</title>
+  <script>
+    if ((!location.hash || location.hash === '#top') && !new URLSearchParams(location.search).has('debug')) {
+      document.documentElement.classList.add('play-intro');
+    }
+    // Start a homepage reload at the hero, preserving section links and history navigation.
+    if (!location.hash && performance.getEntriesByType('navigation')[0]?.type === 'reload') {
+      history.scrollRestoration = 'manual';
+      window.addEventListener('pageshow', () => {
+        history.scrollRestoration = 'auto';
+      }, { once: true });
+    }
+  </script>
+  <link rel="stylesheet" href="./src/styles/showcase.css">
+  <link rel="stylesheet" href="./src/styles/watch.css">
+  <link rel="stylesheet" href="./src/styles/hero.css">
+  <link rel="stylesheet" href="./src/styles/about.css">
+  <link rel="stylesheet" href="./src/styles/navigation.css">
+</head>
+<body>
+  <div class="activation" aria-hidden="true">
+    <img src="%BASE_URL%assets/hands/omnitrix-dial.webp" width="96" height="96" alt="">
+  </div>
+  <header class="site-nav">
+    <nav aria-label="Portfolio navigation">
+      <a class="site-wordmark" href="#top">IRVIN</a>
+      <div class="site-nav-links">
+        <a href="#experience">Experience</a>
+        <a href="#showcase-title">Stack</a>
+        <a href="#selected-projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-highlight" aria-hidden="true"></div>
+      <div class="hero-title">
+        <h1 id="hero-title">Irvin</h1>
+        <img class="hero-portrait" src="%BASE_URL%assets/hero/seated-developer.webp" width="541" height="700" alt="">
+        <span class="hero-bug" aria-hidden="true"></span>
+      </div>
+      <div class="hero-line" aria-hidden="true"><span></span></div>
+      <p>Hi, I’m Irvin. I’m a software engineer. I build mobile apps, write the APIs behind them, and <strong class="hero-catch">catch bugs</strong> before they cause trouble.</p>
+      <nav aria-label="Explore the portfolio">
+        <a href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
+        <a href="#showcase-title">Explore my stack</a>
+        <a href="#selected-projects">View selected projects</a>
+      </nav>
+    </section>
+    <section class="history" id="experience" aria-label="Experience and education">
+      <div class="history-watch" aria-hidden="true">
+        <div class="history-wrist">
+          <img class="history-photo" src="%BASE_URL%assets/hands/omnitrix-wrist.webp" alt="" width="1536" height="1024">
+          <div class="history-dial">
+            <img src="%BASE_URL%assets/hands/omnitrix-dial.webp" alt="" width="170" height="170">
+          </div>
+        </div>
+      </div>
+      <div class="history-entries"><!-- history --></div>
+    </section>
+    <section class="showcase" aria-labelledby="showcase-title">
+      <header>
+        <h2 id="showcase-title">My Superpowers</h2>
+        <p id="showcase-hint">Scroll to reveal the stack</p>
+      </header>
+      <div class="scene">
+        <div class="hand">
+          <img class="pose" src="%BASE_URL%assets/hands/omnitrix/hand-00.webp" alt="" width="760" height="860" fetchpriority="high">
+          <div class="fingertips"></div>
+        </div>
+        <div class="surrounding"></div>
+      </div>
+      <p class="load-status" role="status"></p>
+    </section>
+    <section class="projects" id="selected-projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Selected Projects</h2>
+      <article class="project-row" id="safe-signal">
+        <!-- copy:safe-signal -->
+        <div class="project-media project-phone-cover">
+          <img src="%BASE_URL%assets/projects/safe-signal/sos.png" alt="Hold-for-SOS home screen" width="655" height="1246" loading="lazy">
+          <img src="%BASE_URL%assets/projects/safe-signal/active.png" alt="Active emergency and trusted contact response" width="655" height="1246" loading="lazy">
+        </div>
+        <details class="project-gallery">
+          <summary>View all 5 screenshots</summary>
+          <div class="project-gallery-grid">
+            <figure><img src="%BASE_URL%assets/projects/safe-signal/sos.png" alt="Hold-for-SOS home screen" width="655" height="1246" loading="lazy"><figcaption>Hold-for-SOS home screen</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/safe-signal/active.png" alt="Active emergency and trusted contact response" width="655" height="1246" loading="lazy"><figcaption>Active emergency and trusted contact response</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/safe-signal/details.png" alt="Emergency details and response actions" width="655" height="1246" loading="lazy"><figcaption>Emergency details and response actions</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/safe-signal/responding.png" alt="Responder confirmation" width="655" height="1246" loading="lazy"><figcaption>Responder confirmation</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/safe-signal/tracking.png" alt="Live tracking view" width="655" height="1246" loading="lazy"><figcaption>Live tracking view</figcaption></figure>
+          </div>
+        </details>
+      </article>
+      <article class="project-row" id="okae">
+        <!-- copy:okae -->
+        <div class="project-media project-phone-cover">
+          <img src="%BASE_URL%assets/projects/okae/role-selection.png" alt="Passenger and driver role selection" width="643" height="1246" loading="lazy">
+          <img src="%BASE_URL%assets/projects/okae/driver.png" alt="Driver view while offline" width="643" height="1246" loading="lazy">
+        </div>
+        <details class="project-gallery">
+          <summary>View all 4 screenshots</summary>
+          <div class="project-gallery-grid">
+            <figure><img src="%BASE_URL%assets/projects/okae/role-selection.png" alt="Passenger and driver role selection" width="643" height="1246" loading="lazy"><figcaption>Passenger and driver role selection</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/okae/passenger.png" alt="Passenger view showing signal retry" width="643" height="1246" loading="lazy"><figcaption>Passenger view showing signal retry</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/okae/driver.png" alt="Driver view while offline" width="643" height="1246" loading="lazy"><figcaption>Driver view while offline</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/okae/splash.png" alt="OKAE splash screen" width="643" height="1246" loading="lazy"><figcaption>OKAE splash screen</figcaption></figure>
+          </div>
+        </details>
+      </article>
+      <article class="project-row" id="china-city-catalogue">
+        <!-- copy:china-city-catalogue -->
+        <div class="project-media project-phone-cover">
+          <img src="%BASE_URL%assets/projects/china-city-catalogue/catalogue.png" alt="Product catalogue with categories and recommendations" width="643" height="1246" loading="lazy">
+          <img src="%BASE_URL%assets/projects/china-city-catalogue/product.png" alt="Product details, stock availability, and reserve-for-collection action" width="643" height="1246" loading="lazy">
+        </div>
+        <details class="project-gallery">
+          <summary>View all 5 screenshots</summary>
+          <div class="project-gallery-grid">
+            <figure><img src="%BASE_URL%assets/projects/china-city-catalogue/catalogue.png" alt="Product catalogue with categories and recommendations" width="643" height="1246" loading="lazy"><figcaption>Product catalogue with categories and recommendations</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/china-city-catalogue/product.png" alt="Product details, stock availability, and reserve-for-collection action" width="643" height="1246" loading="lazy"><figcaption>Product details, stock availability, and reserve-for-collection action</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/china-city-catalogue/reservations.png" alt="Pending and confirmed reservations" width="643" height="1246" loading="lazy"><figcaption>Pending and confirmed reservations</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/china-city-catalogue/inventory.png" alt="Retailer inventory with stock levels" width="643" height="1246" loading="lazy"><figcaption>Retailer inventory with stock levels</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/china-city-catalogue/insights.png" alt="Retailer search insights and searches with no results" width="643" height="1246" loading="lazy"><figcaption>Retailer search insights and searches with no results</figcaption></figure>
+          </div>
+        </details>
+      </article>
+      <article class="project-row" id="past-question-paper-app">
+        <!-- copy:past-question-paper-app -->
+        <div class="project-media project-phone-cover">
+          <img src="%BASE_URL%assets/projects/past-papers/topic-browser.png" alt="Subject and topic browser" width="643" height="1246" loading="lazy">
+          <img src="%BASE_URL%assets/projects/past-papers/memo.png" alt="Worked memo and review options" width="643" height="1246" loading="lazy">
+        </div>
+        <details class="project-gallery">
+          <summary>View all 7 screenshots</summary>
+          <div class="project-gallery-grid">
+            <figure><img src="%BASE_URL%assets/projects/past-papers/dark-discovery.png" alt="Signed-in discovery in dark mode" width="643" height="1246" loading="lazy"><figcaption>Signed-in discovery in dark mode</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/topic-browser.png" alt="Subject and topic browser" width="643" height="1246" loading="lazy"><figcaption>Subject and topic browser</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/question.png" alt="Newton’s Laws exam question" width="643" height="1246" loading="lazy"><figcaption>Newton’s Laws exam question</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/progress.png" alt="Study progress by topic" width="643" height="1246" loading="lazy"><figcaption>Study progress by topic</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/memo.png" alt="Worked memo and review options" width="643" height="1246" loading="lazy"><figcaption>Worked memo and review options</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/filters.png" alt="Question filters in dark mode" width="643" height="1246" loading="lazy"><figcaption>Question filters in dark mode</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/past-papers/dark-memo.png" alt="Algebra memo in dark mode" width="643" height="1246" loading="lazy"><figcaption>Algebra memo in dark mode</figcaption></figure>
+          </div>
+        </details>
+      </article>
+      <article class="project-row" id="eish">
+        <!-- copy:eish -->
+        <div class="project-media project-phone-cover">
+          <img src="%BASE_URL%assets/projects/eish/discover.png" alt="Explore groceries with a R500 budget" width="642" height="1246" loading="lazy">
+          <img class="eish-share" src="%BASE_URL%assets/projects/eish/share.png" alt="Adding grocery photos to a post" width="494" height="1098" loading="lazy">
+        </div>
+        <details class="project-gallery">
+          <summary>View all 3 screenshots</summary>
+          <div class="project-gallery-grid">
+            <figure><img src="%BASE_URL%assets/projects/eish/discover.png" alt="Eish feed filtered by a R500 budget" loading="lazy"><figcaption>Browse by budget</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/eish/details.png" alt="Demo grocery post with photos, cost and expected duration" loading="lazy"><figcaption>Explore a grocery post</figcaption></figure>
+            <figure><img src="%BASE_URL%assets/projects/eish/share.png" alt="Two grocery photos selected for upload" loading="lazy"><figcaption>Share your groceries</figcaption></figure>
+          </div>
+        </details>
+      </article>
+    </section>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <figure class="about-portrait">
+        <img src="%BASE_URL%assets/about/irvin-at-laptop-cutout.png" alt="Irvin working at his laptop" width="1373" height="1146" loading="lazy">
+      </figure>
+      <div class="about-copy">
+        <h2 id="about-title">About</h2>
+        <p>I’m Irvin Senwedi. I’m the kind of person who’ll bring up a random idea in conversation and come back a few days later with something to show you. I like figuring things out as I go, and I’m always curious to hear how someone else would tackle the same problem.</p>
+        <p>I’ve got a playful side, too. When I sat down to put this portfolio together, I wondered what my superpowers would be as a software engineer. That’s how I ended up with Flutter on my index finger.</p>
+      </div>
+    </section>
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Let’s build something.</h2>
+      <p>I’m open to software engineering roles and project collaborations.</p>
+      <div class="contact-actions">
+        <a class="email-action" href="mailto:irvinsenwedi@gmail.com">Email me</a>
+        <a class="cv-action" href="%BASE_URL%Irvin-Senwedi-CV.pdf" download>Download CV ↓</a>
+      </div>
+      <a class="social-link" href="https://github.com/IrvinSenwedi">GitHub ↗</a>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-columns">
+        <div class="footer-identity">
+          <a class="footer-wordmark" href="#top">Irvin Senwedi</a>
+          <p>Software engineer building mobile apps and the APIs behind them.</p>
+        </div>
+        <nav aria-label="Footer navigation">
+          <h2>Explore</h2>
+          <ul>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#showcase-title">Technology Stack</a></li>
+            <li><a href="#selected-projects">Selected Projects</a></li>
+            <li><a href="#about">About</a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h2>Contact</h2>
+          <a href="mailto:irvinsenwedi@gmail.com">irvinsenwedi@gmail.com</a>
+          <p><a href="https://github.com/IrvinSenwedi">GitHub ↗</a></p>
+          <a href="%BASE_URL%Irvin-Senwedi-CV.pdf" download>Download CV ↓</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>© 2026 Irvin Senwedi</small>
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+  </footer>
+  <dialog aria-labelledby="technology-title">
+    <form method="dialog"><button class="close" aria-label="Close details" autofocus>×</button></form>
+    <h2 id="technology-title"></h2>
+    <p id="technology-area"></p>
+    <h3>What I do with it</h3>
+    <p id="technology-use"></p>
+    <section id="technology-projects">
+      <h3>Where I’ve used it</h3>
+      <ul></ul>
+    </section>
+  </dialog>
+  <script type="module" src="./src/scripts/showcase.js"></script>
+</body>
+</html>
+
+
+
+
+

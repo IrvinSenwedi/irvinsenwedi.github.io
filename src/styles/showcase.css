@@ -1,0 +1,195 @@
+@import '@fontsource/barlow-condensed/latin-800.css';
+
+@font-face {
+  font-family: Inter;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+
+:root {
+  color: #fff5ed;
+  background: #171218;
+  font: 16px/1.5 Inter, system-ui, sans-serif;
+}
+
+body { margin: 0; }
+
+.showcase {
+  min-height: 100svh;
+  box-sizing: border-box;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  padding: 24px 12px;
+}
+
+header { text-align: center; }
+
+h1, h2 {
+  margin: 0;
+  font: 800 clamp(1.85rem, 5vw, 3.5rem)/1.1 "Barlow Condensed", "Arial Narrow", sans-serif;
+}
+
+header p {
+  margin: .45rem 0 0;
+  color: #e0c9cb;
+  font-size: .875rem;
+}
+
+.scene {
+  position: relative;
+  width: min(100%, 67svh, 680px);
+  aspect-ratio: 760 / 860;
+  margin-top: 32px;
+}
+
+.hand, .fingertips, .surrounding, .pose { position: absolute; inset: 0; }
+
+.pose {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.fingertips, .surrounding { pointer-events: none; }
+
+.technology {
+  position: absolute;
+  z-index: 1;
+  translate: -50% -50%;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 8px;
+  border: 1px solid transparent;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .77);
+  box-shadow: 0 3px 14px rgba(63, 43, 28, .09);
+  pointer-events: auto;
+  cursor: pointer;
+}
+
+.fingertips .technology { translate: -50% calc(-100% - 4px); }
+.technology[hidden] { display: none; }
+
+.technology img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.technology:hover, .technology:focus-visible { border-color: #72584c; }
+.technology:focus-visible, .close:focus-visible { outline: 2px solid #72584c; outline-offset: 2px; }
+
+.load-status:empty { display: none; }
+
+dialog {
+  box-sizing: border-box;
+  width: min(calc(100% - 32px), 460px);
+  border: 1px solid #d7cec0;
+  border-radius: 16px;
+  padding: 30px;
+  background: #fcfaf5;
+  color: #282622;
+}
+
+dialog::backdrop { background: rgba(40, 32, 26, .42); }
+dialog h2 { padding-right: 36px; font-size: 2rem; }
+dialog h3 { margin: 1.15rem 0 .2rem; font-size: 1rem; }
+dialog p { margin: 0; }
+#technology-area { color: #72584c; font-size: .9rem; }
+#technology-projects ul { list-style: none; margin: 0; padding: 0; }
+#technology-projects a {
+  display: block;
+  padding-block: 10px;
+  color: #782237;
+  text-underline-offset: 4px;
+}
+
+.close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  min-width: 44px;
+  min-height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #efebe1;
+  color: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.debug-controls {
+  display: grid;
+  gap: 6px;
+  width: min(100%, 360px);
+}
+
+.debug-controls textarea { min-height: 3rem; font: inherit; }
+[data-debug] .fingertips .technology { touch-action: none; cursor: grab; }
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .showcase { align-content: start; }
+  .scene { width: min(100%, 360px); }
+}
+
+@media (max-width: 380px) {
+  .technology {
+    width: 40px;
+    height: 40px;
+    padding: 7px;
+  }
+}
+
+@media (max-height: 650px) and (orientation: portrait) {
+  .scene { margin-top: 48px; }
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    linear-gradient(118deg, transparent 12%, #eb777a12 12.2%, transparent 12.5% 77%, #ed858522 77.2%, transparent 77.6%),
+    radial-gradient(ellipse 58% 66% at var(--studio-x, 34%) var(--studio-y, 39%),
+      color-mix(in srgb, #8e253b, #3e682d var(--activation, 0%)),
+      transparent 80%),
+    linear-gradient(155deg, #331019, #171218 65%);
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: radial-gradient(#ffd5ca 0.65px, transparent 1px);
+  background-size: 5px 5px;
+  mask-image: linear-gradient(115deg, #000, transparent 62%);
+  opacity: 0.25;
+}
+
+body { isolation: isolate; }
+
+.technology {
+  box-shadow:
+    0 3px 14px rgba(63, 43, 28, .09),
+    0 0 22px 8px color-mix(in srgb, var(--logo-color, transparent) var(--logo-glow, 0%), transparent);
+}
+
+@media (max-width: 560px) {
+  body::before { --studio-x: var(--studio-mobile-x, 24%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before { --studio-x: 50%; --studio-y: 45%; --activation: 30%; }
+}
+

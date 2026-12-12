@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.zip
+projects-mockup.html
+public/assets/about/irvin-at-laptop.png
+public/assets/hands/hand-*.webp
